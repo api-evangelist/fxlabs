@@ -72,15 +72,46 @@ APIsec (listed as "Fxlabs" in Canaan Partners' portfolio directory, which resolv
 
 Everything profiled for APIsec is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fxlabs/](https://apis.io/providers/fxlabs/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [APIsec Platform API](https://apis.io/apis/fxlabs/apisec-platform-api/) — APIsec provides a security testing platform for APIs, offering continuous automated vulnerability scanning and reporting.
+- [APIsec API](https://apis.io/apis/fxlabs/fxlabs-api/) — APIsec API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-19); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [PostServicesCollectorEventRequest](https://apis.io/schemas/fxlabs/fxlabs-post-services-collector-event-request/)
+- [PostServicesCollectorEventResponse](https://apis.io/schemas/fxlabs/fxlabs-post-services-collector-event-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fxlabs Context](https://apis.io/jsonld/fxlabs/fxlabs-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [APIsec API Rules](https://apis.io/rules/fxlabs/fxlabs-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fxlabs Domain Security](https://apis.io/security/fxlabs/fxlabs-domain-security/)
+- [APIsec Authentication](https://apis.io/security/fxlabs/fxlabs-authentication/)
+- [APIsec Domain Security](https://apis.io/security/fxlabs/fxlabs-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [APIsec Plans Pricing](https://apis.io/plans/fxlabs/fxlabs-plans-pricing/)
 
 ## Where to find this API
 
@@ -88,28 +119,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://apisec.ai)
 - [Documentation](https://docs.apisec.ai)
+- [Getting started](https://docs.apisecapps.com/docs/intro)
 - [API reference](https://apisec-inc.github.io/documentation/)
 - [Pricing](https://apisec.ai/pricing)
 - [Sign up](https://apisec.ai/sign-up)
 - [Support](https://apisec.ai/support)
 - [Blog](https://apisec.ai/blog)
+- [Terms of service](https://www.apisec.ai/terms-and-conditions)
 - [Privacy policy](https://apisec.ai/privacy)
 - [GitHub](https://github.com/apisec-inc)
 
 ## API Evangelist rating
 
-**Kin Score 19.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 18.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 34.2 |
+| Access clarity | 27.7 |
 
-**Agent readiness 3.6** — human-only
+**Agent readiness 3.5** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -132,8 +165,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.1** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fxlabs/](https://apis.io/providers/fxlabs/).
 
